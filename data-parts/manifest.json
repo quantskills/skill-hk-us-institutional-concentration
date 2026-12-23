@@ -1,0 +1,24 @@
+[
+  {
+    "file": "outputs_full/raw_us_ranking.csv",
+    "size": 13166664,
+    "sha256": "8cf31a9cd095c507057f37776bc97738acbfdaeda121effde658577fc3aac6ba",
+    "parts": [
+      {
+        "file": "raw_us_ranking.csv.part001",
+        "size": 6291456,
+        "sha256": "b38af79f8ebb430b79ed7f3eb7c25031d0289c7cbdd7fc261d457fa0b364a60d"
+      },
+      {
+        "file": "raw_us_ranking.csv.part002",
+        "size": 6291456,
+        "sha256": "1f1386168e24d78d7b6aa9a92dff6fca8538a5047ad24ba439a147495394efab"
+      },
+      {
+        "file": "raw_us_ranking.csv.part003",
+        "size": 583752,
+        "sha256": "c1bd0a07a31942a18906748833a4c45b6dc02903308f2ce0358ea482b4da09f9"
+      }
+    ]
+  }
+]

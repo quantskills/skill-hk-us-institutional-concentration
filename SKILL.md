@@ -1,6 +1,7 @@
 ---
 name: skill-hk-us-institutional-concentration
 description: Build, compare, and validate institutional ownership structure panels for Hong Kong and US equities with PandaAI investor concentration, ranking, and shareholder-report APIs. Use for ownership breadth, top-holder dominance, HHI, controlling-holder risk, evidence confidence, or within-market institutional ownership screening.
+license: GPL-3.0-only
 ---
 
 # HK-US Institutional Concentration
@@ -112,3 +113,7 @@ Do not call the task complete unless `harness.py` passes, universe and anomaly
 counts are reported, every structure label is traceable to visible metrics, the
 observation-date limitation is explicit, and any return claim uses genuinely
 dated ownership snapshots with the 13F availability lag.
+
+## 运行与维护
+
+QuantSkills 发布维护者为 abgyjaguo。请保留完整仓库，按照 [运行说明](agents/portable-loader.md) 使用同一套脚本。数据来源、参数和适用假设见 [项目说明](README.md)。数据缺失、样本选择和交易成本会限制结论的适用范围。仅供研究与教育，使用前请核对数据授权与风险，不构成投资建议。
