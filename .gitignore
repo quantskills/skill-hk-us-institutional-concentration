@@ -12,3 +12,6 @@ __pycache__/
 # Ad-hoc runtime outputs
 outputs/
 outputs_live/
+
+# Restored locally from verified parts
+/outputs_full/raw_us_ranking.csv
